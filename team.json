@@ -1,0 +1,29 @@
+{
+  "team_name": "Glacial Reckoning",
+  "pokemon": [
+    {
+      "species": "weavile",
+      "moves": ["ice-punch", "night-slash", "brick-break", "x-scissor"]
+    },
+    {
+      "species": "garchomp",
+      "moves": ["earthquake", "dragon-claw", "stone-edge", "flamethrower"]
+    },
+    {
+      "species": "starmie",
+      "moves": ["surf", "ice-beam", "thunderbolt", "flash-cannon"]
+    },
+    {
+      "species": "alakazam",
+      "moves": ["psychic", "focus-blast", "energy-ball", "shadow-ball"]
+    },
+    {
+      "species": "swinub",
+      "moves": ["ice-shard", "earthquake", "ice-beam", "rock-slide"]
+    },
+    {
+      "species": "pichu",
+      "moves": ["volt-tackle", "iron-tail", "signal-beam", "thunderbolt"]
+    }
+  ]
+}
